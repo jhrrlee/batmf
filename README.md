@@ -4,6 +4,8 @@ This repository contains entire code that implements a framework designed for di
 ## Research paper: 
 - Lee, J., Sun, H., Liu, Y., Li, X., 2024. A machine learning framework for remaining useful lifetime prediction of li-ion batteries using diverse neural networks. Energy and AI 15, 100319. https://doi.org/10.1016/j.egyai.2023.100319
 
+See more battery research by [Junghwan Lee](https://jhrrlee.github.io/).
+
 **Temporarily moved cycle by cycle RUL to private repository before publishing research**
 
 ## Resources
